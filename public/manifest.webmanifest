@@ -1,0 +1,17 @@
+{
+  "name": "TurfBuddy Smart Booking",
+  "short_name": "TurfBuddy",
+  "description": "Smart turf slot booking with recommendations and analytics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef4f1",
+  "theme_color": "#12533f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
